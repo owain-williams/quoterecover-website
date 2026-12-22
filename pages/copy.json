@@ -1,0 +1,69 @@
+{
+  "steps": [
+    [
+      "15-minute compliance & backlog check",
+      "We review how you collected enquiries, including the opt-out wording on your quote form. If the form lacked an opt-out, we help you update it for future enquiries."
+    ],
+    [
+      "Branded follow-up, zero IT faff",
+      "You don't need to hand over your email password or touch your DNS. With your permission, we set up a dedicated branded email and UK text channel and write a short, polite 2–3 message sequence in your tone — nothing goes out until you approve every word."
+    ],
+    [
+      "Human-checked replies & diary bookings",
+      "When a homeowner replies, a real person checks the message before anything goes back. Interested homeowners are booked straight into your diary for a showroom visit, home survey, or quote-review call."
+    ],
+    [
+      "End-of-month report",
+      "At the end of the 30 days, you get a plain-English summary of who replied, which appointments were booked, and the quoted value brought back into play."
+    ]
+  ],
+  "rules": [
+    [
+      "You stay in control",
+      "Your business remains the Data Controller for all customer data. QuoteRecover acts strictly as your Data Processor under a written Data Processing Agreement (DPA)."
+    ],
+    [
+      "PECR soft opt-in checked first",
+      "We verify how enquiries were originally collected before sending a single email or text. Every message includes an immediate, one-reply opt-out."
+    ],
+    [
+      "Human review",
+      "You approve the wording of each message before we start. A person checks each reply before we respond."
+    ]
+  ],
+  "questions": [
+    [
+      "Have you done this for other kitchen and bathroom firms?",
+      "QuoteRecover is a new, UK-run service founded by a senior software engineer specifically for independent kitchen and bathroom installers. Because we're onboarding our first founding pilots, we charge £0 upfront — you only pay £100 when we actually book a qualified homeowner back into your diary."
+    ],
+    [
+      "What if you annoy our customers or damage our reputation?",
+      "We never send pushy sales blasts. Each homeowner receives at most 2–3 short, polite, plain-text check-ins (\"Just checking in on the kitchen quote we sent over — still thinking it over, or have you gone another way?\"). You approve the exact wording before we start, every reply is checked by a human, and anyone who says \"no thanks\" is opted out immediately."
+    ],
+    [
+      "Do I have to give you my email password or edit DNS records?",
+      "No. For the 30-day pilot, there is zero IT work on your side. With your written permission, we set up a dedicated branded follow-up email and UK text number so your main inbox and domain are never touched. If you continue long-term and want emails sent from a subdomain of your own website, we can set that up with your web provider later."
+    ],
+    [
+      "How do you check whether you can contact a homeowner?",
+      "Before sending any emails or texts, we review how you collected each enquiry, what opt-out you offered and whether the homeowner has asked you to stop. We leave out any enquiries where eligibility is unclear and put a written Data Processing Agreement (DPA) in place with you."
+    ],
+    [
+      "What if our old enquiry form didn't have an opt-out box?",
+      "We won't use those enquiries for soft opt-in follow-up. We can help you add opt-out wording to your form and check future enquiries individually."
+    ],
+    [
+      "How much of my time does this take?",
+      "About 15 minutes to get started: a short call, exporting your unconverted quotes, showing us your enquiry form wording, and signing the one-page pilot agreement and DPA. After that, you just take the booked appointments."
+    ],
+    [
+      "What if we have fewer than 50 unconverted quotes?",
+      "The 30-day pilot needs at least 50 unconverted quotes. If you have fewer right now, get in touch anyway — we can still help you set up your form and follow-up process for new quotes."
+    ]
+  ],
+  "trust": [
+    ["£0 upfront", "pay £100 only when we book a qualified appointment"],
+    ["UK GDPR & PECR checks", "we check soft opt-in eligibility before sending messages"],
+    ["Zero IT setup", "no inbox passwords or DNS changes needed on your side"]
+  ]
+}
