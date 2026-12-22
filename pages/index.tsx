@@ -66,7 +66,9 @@ export default function HomePage() {
       <Header />
       <main>
         <section className="wrap hero">
-          <h1>Turn quiet kitchen and bathroom quotes back into booked appointments.</h1>
+          <h1>
+            Turn quiet kitchen and bathroom quotes back into <span>booked appointments.</span>
+          </h1>
           <p>
             A quiet inbox after a showroom visit or home survey doesn’t always mean the homeowner
             has ruled out the project. QuoteRecover follows up politely in your own name, handles
